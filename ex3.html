@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Exercice 3</title>
+</head>
+<body>
+
+<script>
+const TAUX_TVA = 0.20;
+let prixHT = 150;
+
+let tva = prixHT * TAUX_TVA;
+let prixTTC = prixHT + tva;
+
+console.log(`Prix HT : ${prixHT} € | TVA : ${tva} € | Prix TTC : ${prixTTC} €`);
+
+// TAUX_TVA = 0.30; ❌ erreur (const ne peut pas changer)
+</script>
+
+</body>
+</html>
